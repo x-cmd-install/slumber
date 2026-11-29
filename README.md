@@ -48,12 +48,12 @@ Total: **49,406** lines of code across **193** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 0 | 0 | 2 | 0 | 2 |
-| last60d | 2026-09-29 | 4 | 8 | 0 | 4 | 0 | 36 |
-| 90d | 2026-08-30 | 4 | 8 | 0 | 5 | 0 | 38 |
-| last180d | 2026-06-01 | 4 | 8 | 0 | 5 | 0 | 40 |
-| 360d | 2025-12-03 | 13 | 98 | 0 | 12 | 4 | 360 |
-| last720d | 2024-12-08 | 29 | 289 | 0 | 38 | 7 | 741 |
+| 30d | 2026-10-30 | 0 | 0 | 0 | 2 | 0 | 0 |
+| last60d | 2026-09-30 | 4 | 8 | 0 | 4 | 0 | 0 |
+| 90d | 2026-08-31 | 4 | 8 | 0 | 5 | 0 | 0 |
+| last180d | 2026-06-02 | 4 | 8 | 0 | 5 | 0 | 0 |
+| 360d | 2025-12-04 | 13 | 96 | 0 | 12 | 4 | 0 |
+| last720d | 2024-12-09 | 29 | 289 | 0 | 38 | 7 | 740 |
 
 ## Release assets
 
@@ -83,6 +83,16 @@ Total: **49,406** lines of code across **193** files in the top 5 languages.
 | [source.tar.gz](https://github.com/LucasPickering/slumber/releases/download/v5.4.4/source.tar.gz) | 1.8 MiB | `native/unknown` |
 | [source.tar.gz.sha256](https://github.com/LucasPickering/slumber/releases/download/v5.4.4/source.tar.gz.sha256) | 81 B | `other` |
 
+## Distribution status
+
+Reported by **17** distros on [repology.org](https://repology.org/project/slumber). **9** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `5.4.4` | ✅ latest |
+| Homebrew | `5.4.4` | ✅ latest |
+| Nix unstable | `5.4.4` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for slumber lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `slumber` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -92,4 +102,4 @@ Install metadata for slumber lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:23:46Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:18:28Z._
