@@ -38,7 +38,7 @@ x install slumber
 
 ## 流行度
 
-- **Star**: 1,241 · **Fork**: 42 · **开放 issue**: 171 · **贡献者**: 12
+- **Star**: 1,240 · **Fork**: 42 · **开放 issue**: 171 · **贡献者**: 12
 
 ## 累计统计
 
@@ -48,12 +48,12 @@ x install slumber
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 0 | 2 | 0 | 0 |
-| last60d | 2026-09-30 | 4 | 8 | 0 | 4 | 0 | 0 |
-| 90d | 2026-08-31 | 4 | 8 | 0 | 5 | 0 | 0 |
-| last180d | 2026-06-02 | 4 | 8 | 0 | 5 | 0 | 0 |
-| 360d | 2025-12-04 | 13 | 96 | 0 | 12 | 4 | 0 |
-| last720d | 2024-12-09 | 29 | 289 | 0 | 38 | 7 | 740 |
+| 30d | 2026-10-31 | 0 | 0 | 0 | 2 | 0 | 2 |
+| last60d | 2026-10-01 | 4 | 8 | 0 | 4 | 0 | 36 |
+| 90d | 2026-09-01 | 4 | 8 | 0 | 4 | 0 | 37 |
+| last180d | 2026-06-03 | 4 | 8 | 0 | 5 | 0 | 40 |
+| 360d | 2025-12-05 | 13 | 94 | 0 | 12 | 4 | 326 |
+| last720d | 2024-12-10 | 29 | 289 | 0 | 38 | 7 | 740 |
 
 ## Release 资产
 
@@ -83,16 +83,6 @@ x install slumber
 | [source.tar.gz](https://github.com/LucasPickering/slumber/releases/download/v5.4.4/source.tar.gz) | 1.8 MiB | `native/unknown` |
 | [source.tar.gz.sha256](https://github.com/LucasPickering/slumber/releases/download/v5.4.4/source.tar.gz.sha256) | 81 B | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/slumber) 上共有 **17** 个发行版报告此项目。**9** 个 ✅ 已是最新上游版本，**7** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `5.4.4` | ✅ latest |
-| Homebrew | `5.4.4` | ✅ latest |
-| Nix unstable | `5.4.4` | ✅ latest |
-
 ## 改进这些数据
 
 slumber 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `slumber` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -102,4 +92,4 @@ slumber 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261129.yml` · 2026-11-29T08:18:29Z._
+_数据快照: `data/card/261130.yml` · 2026-11-30T09:36:09Z._
