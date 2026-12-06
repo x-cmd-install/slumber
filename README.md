@@ -14,15 +14,15 @@ x install slumber
 
 ## Code insight
 
-Total: **49,406** lines of code across **193** files in the top 5 languages.
+Total: **49,395** lines of code across **193** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 43,903 | 3,359 | 4,617 | 151 |
+| Rust | 43,885 | 3,362 | 4,616 | 151 |
 | Yaml | 2,879 | 59 | 91 | 16 |
 | Json | 1,656 | 0 | 1 | 5 |
-| Toml | 766 | 30 | 93 | 18 |
-| Python | 169 | 12 | 67 | 3 |
+| Toml | 767 | 31 | 93 | 18 |
+| Python | 176 | 12 | 67 | 3 |
 
 ## Source
 
@@ -33,7 +33,7 @@ Total: **49,406** lines of code across **193** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v5.4.4` (2026-10-27)
-- **Last commit**: 2026-11-24
+- **Last commit**: 2026-12-06
 - **Assets in release**: 23
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **49,406** lines of code across **193** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 67 · **Merged PRs**: 577 · **Open PRs**: 0 · **Closed issues**: 162 · **Open issues**: 9 · **Commits**: 1346
+- **Releases**: 67 · **Merged PRs**: 577 · **Open PRs**: 0 · **Closed issues**: 162 · **Open issues**: 9 · **Commits**: 1352
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 0 | 1 | 0 | 2 |
-| last60d | 2026-10-06 | 4 | 8 | 0 | 4 | 0 | 36 |
-| 90d | 2026-09-06 | 4 | 8 | 0 | 4 | 0 | 37 |
-| last180d | 2026-06-08 | 4 | 8 | 0 | 5 | 0 | 40 |
-| 360d | 2025-12-10 | 13 | 85 | 0 | 12 | 4 | 326 |
-| last720d | 2024-12-15 | 29 | 288 | 0 | 38 | 7 | 740 |
+| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 4 | 8 | 0 | 4 | 0 | 0 |
+| 90d | 2026-09-07 | 4 | 8 | 0 | 4 | 0 | 0 |
+| last180d | 2026-06-09 | 4 | 8 | 0 | 5 | 0 | 0 |
+| 360d | 2025-12-11 | 13 | 85 | 0 | 12 | 4 | 0 |
+| last720d | 2024-12-16 | 29 | 288 | 0 | 38 | 7 | 746 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for slumber lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:43:08Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T09:09:22Z._
