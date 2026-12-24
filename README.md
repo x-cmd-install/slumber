@@ -38,22 +38,22 @@ Total: **49,395** lines of code across **193** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,242 · **Forks**: 45 · **Open issues**: 172 · **Contributors**: 12
+- **Stars**: 1,244 · **Forks**: 44 · **Open issues**: 172 · **Contributors**: 12
 
 ## Totals (cumulative)
 
-- **Releases**: 67 · **Merged PRs**: 577 · **Open PRs**: 1 · **Closed issues**: 163 · **Open issues**: 9 · **Commits**: 1356
+- **Releases**: 67 · **Merged PRs**: 577 · **Open PRs**: 0 · **Closed issues**: 163 · **Open issues**: 9 · **Commits**: 1356
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 0 | 1 | 1 | 0 | 10 |
-| last60d | 2026-10-24 | 1 | 3 | 1 | 3 | 0 | 17 |
-| 90d | 2026-09-24 | 4 | 8 | 1 | 5 | 0 | 47 |
-| last180d | 2026-06-26 | 4 | 8 | 1 | 6 | 0 | 50 |
-| 360d | 2025-12-28 | 12 | 76 | 1 | 12 | 4 | 300 |
-| last720d | 2025-01-02 | 28 | 273 | 1 | 39 | 7 | 728 |
+| 30d | 2026-11-24 | 0 | 0 | 0 | 1 | 0 | 10 |
+| last60d | 2026-10-25 | 1 | 3 | 0 | 3 | 0 | 17 |
+| 90d | 2026-09-25 | 4 | 8 | 0 | 5 | 0 | 47 |
+| last180d | 2026-06-27 | 4 | 8 | 0 | 6 | 0 | 50 |
+| 360d | 2025-12-29 | 12 | 74 | 0 | 12 | 4 | 300 |
+| last720d | 2025-01-03 | 28 | 271 | 0 | 39 | 7 | 724 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for slumber lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T07:07:04Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T07:01:39Z._
