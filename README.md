@@ -48,12 +48,12 @@ Total: **49,395** lines of code across **193** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 0 | 1 | 0 | 10 |
-| last60d | 2026-10-26 | 1 | 2 | 0 | 3 | 0 | 17 |
-| 90d | 2026-09-26 | 4 | 8 | 0 | 5 | 0 | 47 |
-| last180d | 2026-06-28 | 4 | 8 | 0 | 6 | 0 | 50 |
-| 360d | 2025-12-30 | 12 | 74 | 0 | 12 | 4 | 300 |
-| last720d | 2025-01-04 | 28 | 265 | 0 | 39 | 7 | 724 |
+| 30d | 2026-11-26 | 0 | 0 | 0 | 1 | 0 | 10 |
+| last60d | 2026-10-27 | 1 | 2 | 0 | 3 | 0 | 17 |
+| 90d | 2026-09-27 | 4 | 8 | 0 | 5 | 0 | 47 |
+| last180d | 2026-06-29 | 4 | 8 | 0 | 6 | 0 | 50 |
+| 360d | 2025-12-31 | 12 | 74 | 0 | 12 | 4 | 300 |
+| last720d | 2025-01-05 | 28 | 265 | 0 | 39 | 7 | 723 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for slumber lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:29:32Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:49:24Z._
